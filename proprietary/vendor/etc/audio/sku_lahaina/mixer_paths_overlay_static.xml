@@ -854,10 +854,8 @@
         <!--  mixer controls for receiver/speaker stereo mode  -->
     </path>
 
-    <!-- LineageOS venus #116 fix: keep empty so ultrasound_resume_usecase()
-         (audio_route_force_reset_and_update_path) cannot reset Ultrasound Suspend
-         back to 0 while a loudspeaker path (+18 dB RCV AMP PCM Gain) is active. -->
     <path name="ultrasound-suspend">
+       <ctl name="Ultrasound Suspend" value="1"/>
     </path>
 
     <path name="ultrasound-stop-report">
@@ -924,8 +922,6 @@
        <ctl name="RCV ASPRX1 Slot Position" value="0" />
        <ctl name="RCV ASPTX Ref" value="Ref" />
        <ctl name="Cirrus SP Usecase Config" value="None" />
-       <!-- LineageOS venus #116 fix: suspend Elliptic 93.75 Hz ultrasound while RCV AMP PCM Gain is 18 -->
-       <ctl name="Ultrasound Suspend" value="1" />
     </path>
 
     <path name="speaker-mono">
@@ -948,8 +944,6 @@
        <ctl name="RCV AMP PCM Gain" value="18" />
        <ctl name="RCV PCM Source" value="DSP" />
        <ctl name="RCV ASPTX Ref" value="Ref" />
-       <!-- LineageOS venus #116 fix: suspend Elliptic 93.75 Hz ultrasound while RCV AMP PCM Gain is 18 -->
-       <ctl name="Ultrasound Suspend" value="1" />
     </path>
 
     <path name="speaker-protected">
